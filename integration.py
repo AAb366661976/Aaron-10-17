@@ -22,7 +22,7 @@ def print_student():
     print("Student Name:{}". format(student_name))
     print("-"*30)
 
-    button_print=tk.Button(root, text="Print", command=print_student)
-    button_print.pack(pady=15)
+button_print=tk.Button(root, text="Print", command=print_student)
+button_print.pack(pady=15)
 
 root.mainloop()
