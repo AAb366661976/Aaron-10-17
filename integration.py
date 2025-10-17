@@ -18,10 +18,11 @@ entry_name.pack()
 def print_student():
     student_id = entry_id.get()
     student_name = entry_name.get()
-    print("Student ID:{}", format(student_id))
-    print("Student Name:{}", format(student_name))
+    print("Student ID:{}".format(student_id))
+    print("Student Name:{}". format(student_name))
     print("-"*30)
 
     button_print=tk.Button(root, text="Print", command=print_student)
     button_print.pack(pady=15)
+
 root.mainloop()
